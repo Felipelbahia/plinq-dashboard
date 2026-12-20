@@ -17,7 +17,7 @@
 | `npm install` para com `EBADENGINE` | Node abaixo do mínimo (>=18.0.0) | `nvm install 22 && nvm use` |
 | erro de variável de ambiente ausente | `.env` não criado | passo 4 |
 
-**Pastas de IA (`.agent/`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, `.cursorrules`):** guiam assistentes de IA, citam caminhos da máquina do dono e não são necessárias para rodar o projeto. Em outra máquina só funcionam as skills locais.
+**Pastas de IA (`.agents/`, `CLAUDE.md`, `GEMINI.md`, `AGENTS.md`, `.cursorrules`):** guiam assistentes de IA, citam caminhos da máquina do dono e não são necessárias para rodar o projeto. Em outra máquina só funcionam as skills locais.
 
 **Symlinks versionados:** nenhum. Os links `sip-geral` apontam para o kit local e ficam fora do git.
 
@@ -144,7 +144,7 @@ Se esta pasta for publicada em um repositório GitHub novo:
 
 ```bash
 # 1. Navegue até a pasta do Dashboard
-cd "/Users/macbookpro/Documents/Plinq/Code/Chamados APP/Projeto Dashboard/Dashboard"
+cd "/Users/macbookpro/Documents/IA Projects/Plinq/Suporte/Chamados APP/Projeto Dashboard/Dashboard"
 
 # 2. Inicialize o repositório Git
 git init

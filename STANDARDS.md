@@ -1,7 +1,7 @@
 # Plinq Support Dashboard — Coding Standards & Architecture
 
 > **Reference for AI Agents**  
-> Este documento estabelece as normas de código, convenções de arquitetura e padrões operacionais do projeto **Plinq Support Dashboard (v3.0)**, estendendo a base global em `/Users/macbookpro/Documents/VibeCoding/0 Padrões/STANDARDS_TEMPLATE.md`.
+> Este documento estabelece as normas de código, convenções de arquitetura e padrões operacionais do projeto **Plinq Support Dashboard (v3.0)**, estendendo a base global em `/Users/macbookpro/Documents/IA Projects/_Plataforma/0 Padrões/STANDARDS_TEMPLATE.md`.
 
 ---
 
@@ -33,7 +33,7 @@
 
 ## 3. Estrutura Padrão de Pastas
 
-- **`/.agent`**: Regras multi-IA (`rules/`), scripts de sincronização (`scripts/`), planos (`plans/`) e skills locais (`skills/`).
+- **`/.agents`**: Regras multi-IA (`rules/`), scripts de sincronização (`scripts/`), planos (`plans/`) e skills locais (`skills/`).
 - **`/.claude`**: Diretório de compatibilidade para Claude Code CLI (`skills/`).
 - **`/scripts`**: Scripts de manutenção, build e auditoria de segurança (`generate-config.js`, `security-audit-and-attacks.js`).
 - **`/src`**: Código-fonte do frontend (`dashboard.js` e `styles.css`).
@@ -67,8 +67,8 @@ Este Dashboard só lê e mede o que já aconteceu no ecossistema Chamados APP; e
 
 | Projeto | Caminho | Uso |
 | :--- | :--- | :--- |
-| **Chamados APP (raiz)** | `../../` (`/Users/macbookpro/Documents/Plinq/Code/Chamados APP`) | Esquema `suporteapp_*`, regras de negócio, skills `suporteapp-db-schema` e `suporteapp-sql-cookbook` em `../../.claude/skills/`. |
-| **Supabase Manager** | `/Users/macbookpro/Documents/Plinq/Code/Supabase` | Ferramental de acesso ao mesmo banco `Plinq_V1` — MCP `supabase-plinq`, scripts de conexão direta, práticas de chaves. |
+| **Chamados APP (raiz)** | `../../` (`/Users/macbookpro/Documents/IA Projects/Plinq/Suporte/Chamados APP`) | Esquema `suporteapp_*`, regras de negócio, skills `suporteapp-db-schema` e `suporteapp-sql-cookbook` em `../../.claude/skills/`. |
+| **Supabase Manager** | `/Users/macbookpro/Documents/IA Projects/Plinq/Dados e Automação/Supabase` | Ferramental de acesso ao mesmo banco `Plinq_V1` — MCP `supabase-plinq`, scripts de conexão direta, práticas de chaves. |
 
 Toda consulta MCP ao banco deve usar o servidor `supabase-plinq` (`project_id: hqqzfccgkqdmhznwaxqj`) — é o mesmo projeto Supabase usado pelo Chamados APP e pelo Supabase Manager, não um projeto separado.
 

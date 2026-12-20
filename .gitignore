@@ -40,11 +40,35 @@ Thumbs.db
 # Added by the kit update (2026-11-12): secrets, local plans, machine-specific symlinks
 .env*
 !.env.example
-.agent/plans/
+.agents/plans/
 plans/
-.agent/catalog.html
-.agent/skills/sip-geral
+.agents/catalog.html
+.agents/skills/sip-geral
 .claude/skills/sip-geral
 
 # Exports (data requested by people): local only
 exports/
+
+# Inbox local
+inbox/*
+!inbox/README.md
+
+# núcleo do SIP - Geral (caminho absoluto desta máquina)
+.agents/skills/execution-loop
+.claude/skills/execution-loop
+.agents/skills/brainstorming
+.claude/skills/brainstorming
+.agents/skills/writing-skills
+.claude/skills/writing-skills
+.agents/skills/session-handoff
+.claude/skills/session-handoff
+.agents/skills/verification-before-completion
+.claude/skills/verification-before-completion
+.agents/skills/spec-writing
+.claude/skills/spec-writing
+.agents/skills/plan-writing
+.claude/skills/plan-writing
+.agents/skills/executing-plans
+.claude/skills/executing-plans
+.agents/skills/systematic-debugging
+.claude/skills/systematic-debugging

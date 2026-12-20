@@ -4,7 +4,7 @@ Manifesto local: lista o que este projeto consome de outros hubs (SIPs).
 
 ## SIP - Geral (`sip-geral`)
 - Hub: /Users/macbookpro/Documents/IA Projects/_Plataforma/0 Padrões
-- Instalado/atualizado em: 2026-11-12
+- Instalado/atualizado em: 2026-11-20
 - Skill: sip-geral
 - Agents: nenhum
 - Workflows: nenhum

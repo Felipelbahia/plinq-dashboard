@@ -11,7 +11,7 @@ Atualizado em 2026-11-12. Se este mapa divergir de uma regra de skill, **vale es
 | Conteúdo existente | scripts/ | projeto | | pasta já existente; uso a confirmar com o dono (nada foi movido) |
 | Conteúdo existente | sql/ | projeto | | pasta já existente; uso a confirmar com o dono (nada foi movido) |
 | Conteúdo existente | src/ | projeto | | pasta já existente; uso a confirmar com o dono (nada foi movido) |
-| Planos, loops e handoffs | .agent/plans/ | projeto | `execution-loops/AAAA_MM_DD/<Título>/NN Nome.md`, `handoffs/` | fixo pelas regras do kit; fora do git |
+| Planos, loops e handoffs | .agents/plans/ | projeto | `execution-loops/AAAA_MM_DD/<Título>/NN Nome.md`, `handoffs/` | fixo pelas regras do kit; fora do git |
 | Itens adiados | inbox/ | projeto | `NNN-assunto.md` | fixo pelas regras do kit |
 | Memória de longo prazo | memory.md | projeto | `Problema → Solução` | fixo |
 | Este mapa | docs/ | projeto | | |
@@ -24,7 +24,7 @@ Atualizado em 2026-11-12. Se este mapa divergir de uma regra de skill, **vale es
 5. Dúvida que este mapa não resolve: skill `mapa-de-destinos`.
 
 ## Inconsistências encontradas (nada foi movido)
-- `execution-loops/` na **raiz**: legado; pelo kit o lugar é `.agent/plans/execution-loops/`. Migrar só a pedido do dono.
+- `execution-loops/` na **raiz**: legado; pelo kit o lugar é `.agents/plans/execution-loops/`. Migrar só a pedido do dono.
 
 ## Respostas da conversa de criação
 | Pergunta | Resposta | Data |
